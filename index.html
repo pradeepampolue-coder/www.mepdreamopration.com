@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mepdream Operation Solutions Pvt Ltd</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">
+    <img src="images/logo.png" alt="Mepdream Operation Solutions Pvt Ltd">
+  </a>
+
+  <nav>
+    <a class="active" href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="enquire-btn">ENQUIRE NOW</a>
+  </nav>
+</header>
+
+<!-- ================= HERO WITH ANIMATED BACKGROUND ================= -->
+<section class="hero animated-hero">
+
+  <!-- Animated background layers -->
+  <div class="animated-bg">
+    <span class="layer electrician"></span>
+    <span class="layer plumber"></span>
+    <span class="layer carpenter"></span>
+    <span class="layer mason"></span>
+    <span class="layer painter"></span>
+
+    <!-- Paint tools at bottom -->
+    <span class="paint-layer"></span>
+  </div>
+
+  <!-- Hero text (UNCHANGED) -->
+  <div class="hero-text reveal">
+    <h1>Mepdream operation solutions Pvt Ltd</h1>
+    <p>* 24/7 emergency electrical and technical repairs
+* Fault finding, diagnostics, and troubleshooting
+* Preventive and scheduled maintenance
+* Load management and energy optimization</p>
+    <a href="services.html" class="btn">Explore Our Services</a>
+  </div>
+
+</section>
+
+<!-- ================= CONTENT BELOW (UNCHANGED) ================= -->
+
+<section class="about reveal">
+  <h2>Company Overview</h2>
+  <p>
+    <strong>Mepdream Operation Solutions Pvt Ltd</strong> is a professional,
+    full-service 24/7 electrical and technical maintenance provider serving
+    residential, commercial, and industrial clients. We specialize in emergency
+    electrical support, preventive maintenance, technical troubleshooting, and
+    complete electrical installation solutions.
+  </p>
+</section>
+
+<section class="stats reveal">
+  <div>
+    <h3>24/7</h3>
+    <p>Emergency Support</p>
+  </div>
+  <div>
+    <h3>100%</h3>
+    <p>Safety Compliance</p>
+  </div>
+  <div>
+    <h3>Expert</h3>
+    <p>Certified Technicians</p>
+  </div>
+</section>
+
+<section class="about reveal">
+  <h2>Our Vision</h2>
+  <p>
+    To be a leading and trusted provider of electrical and technical maintenance
+    services, known for reliability, innovation, and unwavering commitment to
+    safety and customer satisfaction.
+  </p>
+
+  <h2 style="margin-top:40px;">Our Mission</h2>
+  <ul>
+    <li>Fast and dependable 24/7 electrical services</li>
+    <li>Highest standards of safety & compliance</li>
+    <li>Cost-effective, long-lasting solutions</li>
+    <li>Transparent, long-term client relationships</li>
+  </ul>
+</section>
+
+<section class="about reveal">
+  <h2>Core Values</h2>
+  <ul>
+    <li><strong>Safety & Compliance</strong></li>
+    <li><strong>Integrity & Transparency</strong></li>
+    <li><strong>Reliability & 24/7 Service</strong></li>
+    <li><strong>Quality Workmanship</strong></li>
+    <li><strong>Customer-Centric Service</strong></li>
+  </ul>
+</section>
+
+<section class="about reveal">
+  <h2>Industries We Serve</h2>
+  <ul>
+    <li>Residential Communities & Apartments</li>
+    <li>Commercial Offices & Buildings</li>
+    <li>Retail Outlets & Shopping Malls</li>
+    <li>Hotels & Restaurants</li>
+    <li>Industrial Units & Warehouses</li>
+    <li>Hospitals & Educational Institutions</li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 Mepdream Operation Solutions Pvt Ltd. All Rights Reserved.
+</footer>
+
+<script>
+  function revealOnScroll() {
+    const reveals = document.querySelectorAll(".reveal");
+    reveals.forEach(el => {
+      if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+        el.classList.add("active");
+      }
+    });
+  }
+  window.addEventListener("scroll", revealOnScroll);
+  revealOnScroll();
+</script>
+
+</body>
+</html>
